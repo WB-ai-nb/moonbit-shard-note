@@ -1,0 +1,44 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "JJ-ai-nb/moonbit-shard-note"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn demo_payload() -> Array[Int]
+
+pub fn recover(Array[ShardCard]) -> Recovery
+
+pub fn render_card(ShardCard) -> String
+
+pub fn render_sheet(Array[ShardCard]) -> String
+
+pub fn validate_card(ShardCard) -> Bool
+
+pub fn validation_commands() -> Array[String]
+
+pub fn weave(String, Array[Int], Int) -> Array[ShardCard]
+
+// Errors
+
+// Types and methods
+pub(all) enum Recovery {
+  Restored(Array[Int])
+  NeedCards(Array[Int])
+  Damaged(String)
+} derive(Eq, @debug.Debug)
+
+pub(all) struct ShardCard {
+  deck : String
+  index : Int
+  data_count : Int
+  width : Int
+  original_len : Int
+  checksum : Int
+  cells : Array[Int]
+} derive(Eq, @debug.Debug)
+
+// Type aliases
+
+// Traits

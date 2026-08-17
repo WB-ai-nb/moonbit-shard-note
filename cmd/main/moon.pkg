@@ -1,0 +1,5 @@
+import {
+  "JJ-ai-nb/moonbit-shard-note" @note,
+}
+
+pkgtype(kind: "executable")
