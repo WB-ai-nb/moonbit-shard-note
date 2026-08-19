@@ -25,7 +25,7 @@ something narrower and more practical:
 ## Install
 
 ```bash
-moon add JJ-ai-nb/moonbit-shard-note
+moon add WB-ai-nb/moonbit-shard-note
 ```
 
 ## Usage

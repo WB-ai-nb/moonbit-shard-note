@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "JJ-ai-nb/moonbit-shard-note"
+package "WB-ai-nb/moonbit-shard-note"
 
 import {
   "moonbitlang/core/debug",

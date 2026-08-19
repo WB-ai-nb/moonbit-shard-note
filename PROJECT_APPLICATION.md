@@ -6,8 +6,8 @@
 - 参赛者：张雨婷
 - 手机号：18055751416
 - 邮箱：2869383487@qq.com
-- GitHub 仓库：https://github.com/JJ-ai-nb/moonbit-shard-note
-- mooncakes 包名：JJ-ai-nb/moonbit-shard-note
+- GitHub 仓库：https://github.com/WB-ai-nb/moonbit-shard-note
+- mooncakes 包名：WB-ai-nb/moonbit-shard-note
 - 主要实现语言：MoonBit
 - 许可证：Apache-2.0
 - 当前版本：0.1.0

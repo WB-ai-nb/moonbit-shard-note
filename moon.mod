@@ -9,13 +9,13 @@
 //   "moonbitlang/x@0.4.6",
 // }
 
-name = "JJ-ai-nb/moonbit-shard-note"
+name = "WB-ai-nb/moonbit-shard-note"
 
 version = "0.1.0"
 
 readme = "README.md"
 
-repository = "https://github.com/JJ-ai-nb/moonbit-shard-note.git"
+repository = "https://github.com/WB-ai-nb/moonbit-shard-note.git"
 
 license = "Apache-2.0"
 

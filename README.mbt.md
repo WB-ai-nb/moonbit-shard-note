@@ -1,4 +1,4 @@
-# JJ-ai-nb/moonbit-shard-note
+# WB-ai-nb/moonbit-shard-note
 
 MoonBit package for printable short-message shard cards.
 
